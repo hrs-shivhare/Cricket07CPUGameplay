@@ -38,8 +38,6 @@ d776dba0cc506b968f7d228e036cf42aeb4abe45a8d1ad0d7226cdebf91553a2
 
 Run `Get-FileHash -LiteralPath .\Cricket07.exe -Algorithm SHA256` from the game folder to identify your build. The hash is diagnostic. The plugin applies its changes only after finding the statistical delivery routine and matching the instruction signatures required by the enabled fixes. If you see `NOT APPLIED`, include the log and executable hash when reporting the issue.
 
-**Cricket07FieldingFixes 1.24** is optional. Both plugins applied successfully in the same game session on the reference build. FieldingFixes handles fielding reactions, catches, keeper behaviour, running between wickets, LBW and uneven bounce through its own settings.
-
 ## INI reference
 
 Edit `Cricket07CPUGameplay.ini` beside the ASI while the game is closed, then restart Cricket 07. The tables show the values in the release INI. Missing entries use built-in defaults, which differ for some pacing and scoring settings. Keep the shipped INI as your starting point.
