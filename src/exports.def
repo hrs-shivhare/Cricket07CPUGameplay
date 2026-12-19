@@ -1,0 +1,4 @@
+LIBRARY Cricket07CPUGameplay
+EXPORTS
+    InitializeASI
+    GetCPUGameplayStatus
